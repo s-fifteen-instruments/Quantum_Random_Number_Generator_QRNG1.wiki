@@ -1,0 +1,1 @@
+Welcome to the Quantum_Random_Number_Generator_QRNG1 wiki!
