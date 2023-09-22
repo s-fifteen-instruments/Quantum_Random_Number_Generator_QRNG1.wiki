@@ -48,7 +48,7 @@ rate of > 450Mbps.
 |-
 |}
 
-===Kernel installation===
+===Kernel driver installation===
 The device current works only with a Linux driver hosted on
 [https://qolah.org/repos/qrng3/]. The driver can be downloaded with
 [https://subversion.apache.org/ subversion] which is packaged with all modern
@@ -83,7 +83,7 @@ is the default package manager.
  $ make
  $ make udev
 
-===Sample Commands===
+===Programs===
 Sample commands to interface to the device can be found in the qrng3/apps/
 directory with some demonstration scripts in the qrng3/demo directory.
 
