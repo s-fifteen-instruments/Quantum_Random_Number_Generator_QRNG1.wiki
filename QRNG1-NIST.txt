@@ -1,0 +1,313 @@
+------------------------------------------------------------------------------
+RESULTS FOR THE UNIFORMITY OF P-VALUES AND THE PROPORTION OF PASSING SEQUENCES
+------------------------------------------------------------------------------
+   generator is </home/homer/programs/qrng3/calib/QRNG1-055-DAC53000-rand>
+------------------------------------------------------------------------------
+ C1  C2  C3  C4  C5  C6  C7  C8  C9 C10  P-VALUE  PROPORTION  STATISTICAL TEST
+------------------------------------------------------------------------------
+ 13   3   7   9  11   8  10  13  13  13  0.350485    100/100     Frequency
+  9   9   8  11  11   8  10  14  10  10  0.971699     99/100     BlockFrequency
+  8  10   6   8   8  14   6   9  20  11  0.062821    100/100     CumulativeSums
+ 10   7   7   7  12  15  11  11   9  11  0.739918     98/100     CumulativeSums
+ 14  11   7  12  15   7   6   9   8  11  0.474986     98/100     Runs
+ 12   9  12   7  14  10  12   4  11   9  0.574903     98/100     LongestRun
+ 10   8   7   9   9  14  10   8   9  16  0.616305     99/100     Rank
+ 11  12  10   7  11   7  10  12  10  10  0.971699    100/100     FFT
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+100   0   0   0   0   0   0   0   0   0  0.000000 *  100/100     NonOverlappingTemplate
+ 12  13  12   6   7  11  13   5  13   8  0.437274     96/100     OverlappingTemplate
+  8  15  12  10   9  10   8   4  12  12  0.514124    100/100     Universal
+  8   9  10  10  14  14  12   4   6  13  0.334538    100/100     ApproximateEntropy
+  5  11  16  12   9   8   7   4   5  10  0.064317     87/87      RandomExcursions
+ 15   7   8   6   8  11   9   9   7   7  0.496841     84/87      RandomExcursions
+  7   8   6   7   7  13  11  10  16   2  0.033751     87/87      RandomExcursions
+  8   5  11  11   5   6  10  14   4  13  0.087559     86/87      RandomExcursions
+  4   9  12   9   7  12   8  11   8   7  0.572333     87/87      RandomExcursions
+ 14   9   4  11   7  12   6  10   5   9  0.206354     85/87      RandomExcursions
+ 14   5  10   3   8   8  11   6  10  12  0.146359     86/87      RandomExcursions
+  7   9   5   9   6   8  12  10   9  12  0.676097     85/87      RandomExcursions
+  9  11   9  10   7   9   9   7   8   8  0.984058     87/87      RandomExcursionsVariant
+ 13   7  12   9  14   6   7   8   7   4  0.180322     87/87      RandomExcursionsVariant
+  9   9  15  12  10   7   8   1   8   8  0.087559     87/87      RandomExcursionsVariant
+  5  13  16  10  10   6   6   5   9   7  0.075138     87/87      RandomExcursionsVariant
+  8  11  11  12  14   6   6   7   7   5  0.267238     87/87      RandomExcursionsVariant
+ 11   8   2  17  10   9   8  10   4   8  0.026277     87/87      RandomExcursionsVariant
+ 10   3   9  15  11   8   9   5   7  10  0.168344     87/87      RandomExcursionsVariant
+ 10   7  13  10   7   4   7  14  11   4  0.117948     87/87      RandomExcursionsVariant
+  7  11   9   9  10   9   8  10   6   8  0.959132     87/87      RandomExcursionsVariant
+  9   2  10   7  12   9   7  11   7  13  0.220448     87/87      RandomExcursionsVariant
+  7   6   5  10  12  11  15   4   8   9  0.136304     87/87      RandomExcursionsVariant
+  3   8  11   8  10   8  11   6  14   8  0.284375     86/87      RandomExcursionsVariant
+  3   6   9   9  11   6  13   6  17   7  0.022187     86/87      RandomExcursionsVariant
+  4   6  11   6   9   7  11  15  11   7  0.168344     86/87      RandomExcursionsVariant
+  7   7   5  11   9   7   8  15   7  11  0.340461     85/87      RandomExcursionsVariant
+  7   8   8   9  10   9  13  12   5   6  0.572333     86/87      RandomExcursionsVariant
+  9   8  12  11  10  13   5   8   7   4  0.340461     87/87      RandomExcursionsVariant
+  8  11  15  10   3  12   6   9   9   4  0.075138     85/87      RandomExcursionsVariant
+  9  12  11  13   6   9   8  15   3  14  0.181557    100/100     Serial
+  8  11   9  11  10  11  13   5  13   9  0.816537     99/100     Serial
+ 11  14  10   8   9   7  16  10  10   5  0.419021    100/100     LinearComplexity
+
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+The minimum pass rate for each statistical test with the exception of the
+random excursion (variant) test is approximately = 96 for a
+sample size = 100 binary sequences.
+
+The minimum pass rate for the random excursion (variant) test
+is approximately = 83 for a sample size = 87 binary sequences.
+
+For further guidelines construct a probability table using the MAPLE program
+provided in the addendum section of the documentation.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+________________________________________________________________________________
+
+		FILE = /home/homer/programs/qrng3/calib/QRNG1-055-DAC53000-rand		ALPHA = 0.0100
+________________________________________________________________________________
+
+		BITSREAD = 10000000 0s = 4997012 1s = 5002988
+		BITSREAD = 10000000 0s = 4999963 1s = 5000037
+		BITSREAD = 10000000 0s = 5001448 1s = 4998552
+		BITSREAD = 10000000 0s = 4998201 1s = 5001799
+		BITSREAD = 10000000 0s = 4998839 1s = 5001161
+		BITSREAD = 10000000 0s = 4996298 1s = 5003702
+		BITSREAD = 10000000 0s = 4998600 1s = 5001400
+		BITSREAD = 10000000 0s = 5001321 1s = 4998679
+		BITSREAD = 10000000 0s = 4999443 1s = 5000557
+		BITSREAD = 10000000 0s = 5000646 1s = 4999354
+		BITSREAD = 10000000 0s = 5000853 1s = 4999147
+		BITSREAD = 10000000 0s = 4996215 1s = 5003785
+		BITSREAD = 10000000 0s = 5001483 1s = 4998517
+		BITSREAD = 10000000 0s = 5000815 1s = 4999185
+		BITSREAD = 10000000 0s = 4999684 1s = 5000316
+		BITSREAD = 10000000 0s = 5000954 1s = 4999046
+		BITSREAD = 10000000 0s = 5000265 1s = 4999735
+		BITSREAD = 10000000 0s = 5000978 1s = 4999022
+		BITSREAD = 10000000 0s = 5000536 1s = 4999464
+		BITSREAD = 10000000 0s = 4998488 1s = 5001512
+		BITSREAD = 10000000 0s = 4999640 1s = 5000360
+		BITSREAD = 10000000 0s = 5000100 1s = 4999900
+		BITSREAD = 10000000 0s = 4997064 1s = 5002936
+		BITSREAD = 10000000 0s = 5000408 1s = 4999592
+		BITSREAD = 10000000 0s = 5000118 1s = 4999882
+		BITSREAD = 10000000 0s = 5001944 1s = 4998056
+		BITSREAD = 10000000 0s = 5002604 1s = 4997396
+		BITSREAD = 10000000 0s = 5000006 1s = 4999994
+		BITSREAD = 10000000 0s = 5001369 1s = 4998631
+		BITSREAD = 10000000 0s = 4998286 1s = 5001714
+		BITSREAD = 10000000 0s = 5001759 1s = 4998241
+		BITSREAD = 10000000 0s = 4999854 1s = 5000146
+		BITSREAD = 10000000 0s = 4998657 1s = 5001343
+		BITSREAD = 10000000 0s = 5002394 1s = 4997606
+		BITSREAD = 10000000 0s = 5000895 1s = 4999105
+		BITSREAD = 10000000 0s = 5000478 1s = 4999522
+		BITSREAD = 10000000 0s = 5000381 1s = 4999619
+		BITSREAD = 10000000 0s = 5000711 1s = 4999289
+		BITSREAD = 10000000 0s = 5000485 1s = 4999515
+		BITSREAD = 10000000 0s = 5000520 1s = 4999480
+		BITSREAD = 10000000 0s = 4999562 1s = 5000438
+		BITSREAD = 10000000 0s = 4996612 1s = 5003388
+		BITSREAD = 10000000 0s = 4999186 1s = 5000814
+		BITSREAD = 10000000 0s = 4999967 1s = 5000033
+		BITSREAD = 10000000 0s = 5000007 1s = 4999993
+		BITSREAD = 10000000 0s = 4999020 1s = 5000980
+		BITSREAD = 10000000 0s = 4999648 1s = 5000352
+		BITSREAD = 10000000 0s = 5000614 1s = 4999386
+		BITSREAD = 10000000 0s = 5002915 1s = 4997085
+		BITSREAD = 10000000 0s = 5003550 1s = 4996450
+		BITSREAD = 10000000 0s = 5001264 1s = 4998736
+		BITSREAD = 10000000 0s = 4999586 1s = 5000414
+		BITSREAD = 10000000 0s = 4998716 1s = 5001284
+		BITSREAD = 10000000 0s = 5000269 1s = 4999731
+		BITSREAD = 10000000 0s = 4999728 1s = 5000272
+		BITSREAD = 10000000 0s = 5001559 1s = 4998441
+		BITSREAD = 10000000 0s = 5000349 1s = 4999651
+		BITSREAD = 10000000 0s = 4997109 1s = 5002891
+		BITSREAD = 10000000 0s = 5000609 1s = 4999391
+		BITSREAD = 10000000 0s = 4997286 1s = 5002714
+		BITSREAD = 10000000 0s = 4999536 1s = 5000464
+		BITSREAD = 10000000 0s = 4998898 1s = 5001102
+		BITSREAD = 10000000 0s = 4999878 1s = 5000122
+		BITSREAD = 10000000 0s = 5003377 1s = 4996623
+		BITSREAD = 10000000 0s = 5001370 1s = 4998630
+		BITSREAD = 10000000 0s = 5000315 1s = 4999685
+		BITSREAD = 10000000 0s = 4999367 1s = 5000633
+		BITSREAD = 10000000 0s = 5001149 1s = 4998851
+		BITSREAD = 10000000 0s = 5000173 1s = 4999827
+		BITSREAD = 10000000 0s = 4999267 1s = 5000733
+		BITSREAD = 10000000 0s = 5001897 1s = 4998103
+		BITSREAD = 10000000 0s = 5001102 1s = 4998898
+		BITSREAD = 10000000 0s = 5001549 1s = 4998451
+		BITSREAD = 10000000 0s = 4998982 1s = 5001018
+		BITSREAD = 10000000 0s = 5000497 1s = 4999503
+		BITSREAD = 10000000 0s = 5001328 1s = 4998672
+		BITSREAD = 10000000 0s = 4999677 1s = 5000323
+		BITSREAD = 10000000 0s = 4999347 1s = 5000653
+		BITSREAD = 10000000 0s = 4997245 1s = 5002755
+		BITSREAD = 10000000 0s = 5001905 1s = 4998095
+		BITSREAD = 10000000 0s = 4998819 1s = 5001181
+		BITSREAD = 10000000 0s = 4999158 1s = 5000842
+		BITSREAD = 10000000 0s = 5000441 1s = 4999559
+		BITSREAD = 10000000 0s = 5000070 1s = 4999930
+		BITSREAD = 10000000 0s = 4999860 1s = 5000140
+		BITSREAD = 10000000 0s = 4999864 1s = 5000136
+		BITSREAD = 10000000 0s = 4999741 1s = 5000259
+		BITSREAD = 10000000 0s = 4999719 1s = 5000281
+		BITSREAD = 10000000 0s = 5000387 1s = 4999613
+		BITSREAD = 10000000 0s = 4997805 1s = 5002195
+		BITSREAD = 10000000 0s = 5000455 1s = 4999545
+		BITSREAD = 10000000 0s = 4998344 1s = 5001656
+		BITSREAD = 10000000 0s = 5001030 1s = 4998970
+		BITSREAD = 10000000 0s = 4999290 1s = 5000710
+		BITSREAD = 10000000 0s = 4998799 1s = 5001201
+		BITSREAD = 10000000 0s = 5002221 1s = 4997779
+		BITSREAD = 10000000 0s = 5000750 1s = 4999250
+		BITSREAD = 10000000 0s = 4999814 1s = 5000186
+		BITSREAD = 10000000 0s = 5001192 1s = 4998808
+		BITSREAD = 10000000 0s = 4997322 1s = 5002678
