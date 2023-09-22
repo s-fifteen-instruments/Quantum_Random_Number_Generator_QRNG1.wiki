@@ -48,7 +48,7 @@ rate of > 450Mbps.
 |-
 |}
 
-===Software===
+===Kernel installation===
 The device current works only with a Linux driver hosted on
 [https://qolah.org/repos/qrng3/]. The driver can be downloaded with
 [https://subversion.apache.org/ subversion] which is packaged with all modern
@@ -83,7 +83,7 @@ is the default package manager.
  $ make
  $ make udev
 
-====Sample Commands====
+===Sample Commands===
 Sample commands to interface to the device can be found in the qrng3/apps/
 directory with some demonstration scripts in the qrng3/demo directory.
 
@@ -99,6 +99,19 @@ outputfile in binary (-b option). To read the plain 12-bit ADC data set -m 0 -s
   -227
   38
   -456
+
+These useful C programs are available in the apps directory.
+{| class="wikitable"
+| colspan="2"| '''Useful C programs:'''
+|-
+| sampleadc || Returns the requested fast ADC data in the samples and format specified
+|-
+| setdac || Sets the Laser driver DAC from 0--65536
+|-
+| monitor || Reads the slow ADC data which measures the Detector monitor voltages, Laser PD monitor voltage and thermistor voltage 
+|-
+|-
+|}
 
 ====Demo scripts====
 In the directory qrng3/demo/ there are several scripts to generate passwords
