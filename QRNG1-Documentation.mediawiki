@@ -49,160 +49,67 @@ rate of > 450Mbps.
 |}
 
 ===Software===
-The device current works only with a Linux driver hosted on [https://qolah.org/repos/qrng3/]. The driver can be downloaded with
-  Standard Serial Settings
-  Baud Rate      : 115200
-  Data Bits      : 8
-  Parity         : None
-  Stop Bit       : 1
-  Flow Control   : RTS/CTS
+The device current works only with a Linux driver hosted on
+[https://qolah.org/repos/qrng3/]. The driver can be downloaded with
+[https://subversion.apache.org/ subversion] which is packaged with all modern
+Linux distributions. Packages to build a custom kernel driver is also needed.
+The standard packages differ on different systems, we list command line examples
+for Debian-based, Redhat-based and OpenSuse-base package managers below.
 
-====Set Commands====
-By entering the <code>HELP</code> command, the device replies with a number of commands:
+====Debian based====
+[https://wiki.debian.org/Apt apt] is the default package manager.
+ $ sudo apt install -y subversion build-essentials
+ $ svn checkout https://qolah.org/repos/qrng3
+ $ cd qrng3
+ $ make
+ $ make udev
 
- Simple USB counter / timestamp device.
- 
- Usage: Send plaintext commands, separated by newline/cr or semicolon.
-        An eventual reply comes terminated with cr+lf.
- 
- Important commands:
- 
- *IDN?     Returns device identifier
- *RST      Resets device
- TIME     <value>
-           Set the gate time to <value> in msec.
-           Default is 1000, minimum is 1, max 65535.
- TIME?     Returns the current gate time.
- COUNTS?   Triggers a counting window, and replies with the number of
-           detected events as a list of space-separated integers.
- ABORT     Stops current counting cycle.
- SINGLES   Return only singles (mode 0).
- PAIRS     Return singles and pairs (mode 1).
- TIMESTAMP Returns timestamps as packed binary patterns (mode 3).
- MODE?     Returns device counting mode.
- TTL       Process TTL inputs (threshold +1.6V, positive edge)
- NIM       Process NIM inputs (threshold -0.5V, negative edge).
- LEVEL?    Returns input threshold voltage and polarity (POS or NEG).
- REFCLK    <value>
-           Sets the reference clock source, where <value> is 0 for autoselect,
-           1 to force external reference, and 2 to force the internal reference.
-           In auto mode, an external clock is considered ok if 9MHz<f<11MHz.
- REFCLK?   queries the current reference clock setting (reply is 0, 1 or 2).
- ECLOCK?   queries external clock status. returns 1 if an external clock
-           with a frequency 9...1MHz is detected, or 0 otherwise.
- POS <voltage>, NEG <voltage>
-           Sets input to detect positive or negative edges at a given
-           threshold <voltage> (range -3.3...+3.3V).
- HELP      Print this help text.
+====Redhat based====
+[https://docs.fedoraproject.org/en-US/fedora/latest/system-administrators-guide/package-management/DNF/
+dnf] is the default package manager.
+ $ sudo dnf install -y subversion
+ $ sudo dnf group install -y "C Development Tools and Libraries" "Development Tools"
+ $ svn checkout https://qolah.org/repos/qrng3
+ $ cd qrng3
+ $ make
+ $ make udev
 
+====Suse based====
+[https://documentation.suse.com/smart/systems-management/html/concept-zypper/index.html
+zypper] is the default package manager.
+ $ sudo zypper install -y subversion gcc make kernel-devel nmap
+ $ svn checkout https://qolah.org/repos/qrng3
+ $ cd qrng3
+ $ make
+ $ make udev
 
-Multiple commands can be sent with a semi colon in between with no space. An example command is show below.
+====Sample Commands====
+Sample commands to interface to the device can be found in the qrng3/apps/
+directory with some demonstration scripts in the qrng3/demo directory.
 
- *RST;TTL;TIME100;TIMESTAMP;COUNTS?
-This prompts device to reset its configuration, triggers with TTL pulse with a gate time of 100ms, 
-works in Timestamp mode, and then returns the data for each event within the gate time.
+ $ ./qrng3/apps/setdac -v 53000 -d /dev/ioboards/qrng_t3*
+ $ ./qrng3/sampleadc -d /dev/ioboards/qrng_t3* -m1 -b -n 5 -o outputfile
 
-====Data Reading====
-In singles mode, device will return the counts for each channel in ASCII characters. 
-{|class="wikitable"
-|-
-!Return Character
-||0||1||2||3
-|-
-!meaning
-||Ch1||Ch2||Ch3||Ch4
-|}
+This will set the onboard DAC that drives the laser to 53000 (max 65536) and
+then read 5 samples (-n) of random 16-bit numbers (2 bytes) and save it to
+outputfile in binary (-b option). To read the plain 12-bit ADC data set -m 0 -s
 
-In pairs mode, device will return the counts for each channel and coincidences of four pairs of detection channels. Note that coincidence events is triggered by overlap in pulses.
-{|class="wikitable"
-|-
-!Return Character
-||0||1||2||3||4||5||6||7
-|-
-!meaning
-||Ch1||Ch2||Ch3||Ch4||Ch1-Ch3||Ch1-Ch4||Ch2-Ch3||Ch2-Ch4
-|}
+===Randmoness testing===
+Test of the QRNG1 against dieharder and NIST STS. dieharder can found packaged
+in some modern linux distribution. Otherwise it can be downloaded from
+[https://webhome.phy.duke.edu/~rgb/General/dieharder.php here]. A github
+version which is more simpler to work with and better documentation can be found
+[https://github.com/terrillmoore/NIST-Statistical-Test-Suite here].
+In this example we are writing 200 gigabytes worth of randomness to a file and
+running both tests on the same file.
 
-In timestamping mode, the device will return integer multiples of 32-bit data within the set integration time. Data consists of two 16bit wide words per event, with the following meanig:
-{|class="wikitable"
-|
-! colspan="5"|MSW (second word)
-! colspan="12"|LSW (first word)
-|-
-!bit in word
-|15||...||2||1||0||15||14||13||12||...||7||6||5||4||3||..||0
-|-
-!meaning
-|colspan="13"|time (multiple of 2ns, 27 bit)
-|dummyflag
-|colspan="3"|detector pattern
-|}
-
-The 32 bit result per event results is made up by a 27 bit time (multiples of 2ns), a dummy flag, and four detector bits. The dummy flag indicates that the event had no detector events, but allows for synchronization of a higher level counter to extend the range of the timing information. It guarantees that the most significant bit of the timing information always toggles. Note the order of bits when converting the binary data into time in integers, they might need to be flipped usually. 
-
-===Sample Interface===
-Simple codes were written in Python and Labview for users to quickly familiarize with the devices. The Python script works across all operating systems since it does not rely on any external libraries in C.
-
-====Labview Interface====
-Access to the device is can be made easily through serial communication, which requires NI-VISA package pre-installed in the Labview environment. The Labview sample code is available in the github folder [https://github.com/s-fifteen-instruments/Timestamp_TDC/tree/master/labview here]. 
-
-The counting functions of the device can be tested with Counter.vi, which allows user to set basic configurations like standard trigger modes, counter mode, gate timing. Before running the VI, it is important to note the COM port used for your device, then set the correct COM port on VISA resource name. The rough guide to getting the counter running is listed below:
-
-# Check serial settings. The default is already set to work for TDC1.
-# Max Read Buffer is the maximum number of bytes to read , which is not important for counter mode because the message reading stops upon reading the termination character. Set default to 100.
-# Set gate timing 1ms - 1000ms, counter mode and trigger mode.
-# Click "Config SET" button.
-# Run VI.
-# You will see the return characters of the device updating along with the waveform chart for the readings.
-# If you wish to stop counting, or change config, please use the stop button provided.
-# Note: Terminating the VI abruptly during run without using the STOP button might cause error in subsequent runs. Run VI again from step 3 and click the stop button before stopping to get around this bug.
-
-For testing the timestamp function, we can use Timestamp.vi. This is a similar function to Counter.vi, with the exception that it does not read termination characters in the timestamp mode as the device return characters are streaming without any end of lines. The VI will run continuously and concatenate the data from previous loops, be mindful of the effect on the computer memory for prolonged recordings (you don't want to crash Windows when doing an important experiment). Note that the loop of the timestamp function has a constant delay of 500 ms , which is arbitrary. One can shorten this time but must note there should be some time allocated for the device to finish parsing the values.
-
-The event pattern is
-  [no signal] [Signal at Ch 4][Signal at Ch 3][Signal at Ch 2][Signal at Ch 1]  [27-bit timestamp in nanoseconds]
-
-Steps to use the VI is outlined below:
-# Check COM port.
-# Set trigger mode to either TTL or NIM, gate time and the path to write the timestamp data.
-# Run VI.
-# You will see that the spreadsheet string is updated every 0.5 s with timestamp data parsed from binary arrays generated within the gate time.
-
-====Python Interface====
-A [https://github.com/s-fifteen-instruments/Timestamp_TDC/tree/master/python script] independent of the original C-file was written, giving user the ability to use the counting and timestamp mode independent of software environment. The required packages to use this Python script are below.
-  Required Packages:
-  tkinter
-  numpy
-  matplotlib
-  time
-  csv
-  pyserial
-'''Note for people totally new to Python:''' It is easier to install Anaconda, and get the necessary packages via its package manager. Most packages are already included in the initial installation of Python.
-
-In this package, '''usbcount.py''' is the main class that is used for accessing various functions in the counter device. The device path must be defined in this class before starting. Examples of device path are shown below:
-  Windows
-  "COMx"
-  Linux
-  "/dev/serial/by-id/..."
-For Windows user, you can identify the COM port the device is connected to via Windows device manager under the Ports list. For Linux users, make sure you have root access to use the device. The device path can be found easily in 
-   /dev/serial/by-id/...
-,where the name of the device will be listed if connected to the computer.
-
-NOTE: There is a branch of this depository that has a part that lists down all connected serial port for user selection.
-This works across all OS theoretically.
-
-The first sample script is '''counter_FPGA_GUI''', this script operates in the pairs mode, where the device is probed periodically to obtain the counts for each devices and also coincidence events between channels. The host starts sending read command upon pressing the '''start''' button, and stops reading with the '''stop''' button. The '''set gate time''' will update the gate time based on the integer in the '''Gate Time''' text box. In this file, one can change the trigger mode of the device at the beginning of the script (around line 24), under '''signal_type''' string variable. 
-
-The GUI calls usbcount to obtain the counter values and updates the text in the front end, which is then represented in the y-axis of the graph. We also note that the time axis of the graph is current UTC time in milliseconds.
-
-The second sample script is '''timestamp_FPGA''' , which uses the device in the timestamp mode. This script calls usbcount to record event times. The 27-bit time event is processed into timestamps in ''ns'' and then parsed in a CSV file. In the GUI, the '''start''' button initializes the script that calls the timestamp function periodically, where the period is defined by the gate time plus a 10 ''ms'' delay. Please be careful that the loop will stay running until the '''stop''' button is pressed. The '''Timestamp Snapshot''' button records values within one loop and the gate time can be set in the text box on the bottom right of the GUI. The path of the CSV file is defined in the GUI script (line 23) 
-Note:For the latest branch, the are two files that are  generated, histo parses a collated histogram data, while timeevents collate the individual events detected by counter. Format of histogram data starts with a preamble of binwidth, maxbins, count at channel 1, count at channel 2, coincidence, followed by individual bin values.
-The bit rate for this script is roughly <120 Mbps, where data is streamed continuously during integration time. When the count rate gets too high, say >2 Mevents/s there might be issues with buffer overflows and the data received will be corrupted. This rate varies from computer to computer as the rate is still far from the USB 2.0 limit of 480 Mbps. One can further process (eg: calculating correlation) the timestamp data by taking data from the GUI or reading from the generated text file.
-
-The event pattern for timestamp is:
-  [no signal] [Signal at Ch 4][Signal at Ch 3][Signal at Ch 2][Signal at Ch 1]  [27-bit timestamp in nanoseconds]
-
-Note: When there is no signal, the device will flag a no signal character on the event pattern after a period of of 135 and 270 ms. If your integration time is less than that, it is unlikely you will see this flag in the event there is no signal.
+ $./qrng3/apps/setdac -v 53000 -d /dev/ioboards/qrng_t3*
+ $./qrng3/apps/sampleadc -d /dev/ioboards/qrng_t3* -m1 -b -o outfile -n 100000000000
+ $ dieharder -g 201 -f outfile -a -k -Y 2 > dieharder_report
+ $ ln -s ~/NIST-Statistical-Test-Suite/sts/experiments/
+ $ ln -s ~/NIST-Statistical-Test-Suite/sts/assess
+ $ echo -e 0\\noutfile\\n1\\n0\\n10\\n1\\n | ./assess 10000000
+ $ cat experiments/AlgorithmTesting/*.txt > NIST_report
 
 ===Contacts===
 For details regarding the device and questions, please contact
