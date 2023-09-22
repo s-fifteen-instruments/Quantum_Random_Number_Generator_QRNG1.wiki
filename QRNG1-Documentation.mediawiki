@@ -35,7 +35,7 @@ rate of > 450Mbps.
 |-
 |NIST SP 800-22 || [[Pass|QRNG1-NIST.txt]]
 |-
-|Dieharder || [[Pass|QRNG1-dieharder.txt]]
+|Dieharder || [[Pass|QRNG1-diehard.txt]]
 |-
 | colspan="2" |'''Interface:'''
 |-
@@ -65,8 +65,8 @@ for Debian-based, Redhat-based and OpenSuse-base package managers below.
  $ make udev
 
 ====Redhat based====
-[https://docs.fedoraproject.org/en-US/fedora/latest/system-administrators-guide/package-management/DNF/
-dnf] is the default package manager.
+[https://docs.fedoraproject.org/en-US/fedora/latest/system-administrators-guide/package-management/DNF/ dnf]
+is the default package manager.
  $ sudo dnf install -y subversion
  $ sudo dnf group install -y "C Development Tools and Libraries" "Development Tools"
  $ svn checkout https://qolah.org/repos/qrng3
@@ -75,8 +75,8 @@ dnf] is the default package manager.
  $ make udev
 
 ====Suse based====
-[https://documentation.suse.com/smart/systems-management/html/concept-zypper/index.html
-zypper] is the default package manager.
+[https://documentation.suse.com/smart/systems-management/html/concept-zypper/index.html zypper]
+is the default package manager.
  $ sudo zypper install -y subversion gcc make kernel-devel nmap
  $ svn checkout https://qolah.org/repos/qrng3
  $ cd qrng3
@@ -88,15 +88,24 @@ Sample commands to interface to the device can be found in the qrng3/apps/
 directory with some demonstration scripts in the qrng3/demo directory.
 
  $ ./qrng3/apps/setdac -v 53000 -d /dev/ioboards/qrng_t3*
- $ ./qrng3/sampleadc -d /dev/ioboards/qrng_t3* -m1 -b -n 5 -o outputfile
+ $ ./qrng3/apps/sampleadc -d /dev/ioboards/qrng_t3* -m1 -b -n 5 -o outputfile
 
 This will set the onboard DAC that drives the laser to 53000 (max 65536) and
 then read 5 samples (-n) of random 16-bit numbers (2 bytes) and save it to
 outputfile in binary (-b option). To read the plain 12-bit ADC data set -m 0 -s
+ $  ./qrng3/apps/sampleadc -d /dev/ioboards/qrng_t3* -m0 -s -n 5
+  -301
+  -23
+  -227
+  38
+  -456
 
 ====Demo scripts====
 In the directory qrng3/demo/ there are several scripts to generate passwords
 based on the random numbers from the QRNG1.
+ $ cd qrng3/demo
+ $ ./shortpassword.sh
+ xMoH17hdWrkkRzLG
 
 ===Randmoness testing===
 Test of the QRNG1 against dieharder and NIST STS. dieharder can found packaged
