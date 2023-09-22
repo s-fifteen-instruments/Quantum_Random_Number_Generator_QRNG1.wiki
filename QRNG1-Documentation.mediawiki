@@ -12,7 +12,7 @@ This random gaussian voltage can be sent directly to the host PC or pass through
 a [https://patents.google.com/patent/EP3423935B1/en patented] Linear Feedback
 Shift Register (LFSR) randomness extractor. This has an extraction ratio of 50%
 and outputs it as a 16-bit word to the host PC in either binary or a ascii value
-between -2^15 to 2^15-1.
+between -2<sup>15</sup> to 2<sup>15</sup>-1.
 
 This iteration of the device requires a dedicated linux
 [https://qolah.org/repos/qrng3/driver driver] that is used to achieve a transfer
@@ -33,9 +33,9 @@ rate of > 450Mbps.
 |-
 |Random Bit Rate || 480Mbps (Theoretical USB2.0 limit)
 |-
-|NIST SP 800-22 || [QRNG1-NIST.txt Pass]
+|NIST SP 800-22 || [[Pass|QRNG1-NIST.txt]]
 |-
-|Dieharder || [QRNG1-dieharder.txt Pass]
+|Dieharder || [[Pass|QRNG1-dieharder.txt]]
 |-
 | colspan="2" |'''Interface:'''
 |-
@@ -43,13 +43,13 @@ rate of > 450Mbps.
 |-
 |Data format || Binary or Text 
 |-
-|Text format || -2^15 to 2^15-1 16-bits word
+|Text format || -2<sup>15</sup> to 2<sup>15</sup>-1 16-bits word
 |-
 |-
 |}
 
 ===Software===
-The device does not require a driver to operate, requiring only serial communication between host and device.
+The device current works only with a Linux driver hosted on [https://qolah.org/repos/qrng3/]. The driver can be downloaded with
   Standard Serial Settings
   Baud Rate      : 115200
   Data Bits      : 8
