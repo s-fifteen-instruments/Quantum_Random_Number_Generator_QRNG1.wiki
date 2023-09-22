@@ -94,6 +94,10 @@ This will set the onboard DAC that drives the laser to 53000 (max 65536) and
 then read 5 samples (-n) of random 16-bit numbers (2 bytes) and save it to
 outputfile in binary (-b option). To read the plain 12-bit ADC data set -m 0 -s
 
+====Demo scripts====
+In the directory qrng3/demo/ there are several scripts to generate passwords
+based on the random numbers from the QRNG1.
+
 ===Randmoness testing===
 Test of the QRNG1 against dieharder and NIST STS. dieharder can found packaged
 in some modern linux distribution. Otherwise it can be downloaded from
