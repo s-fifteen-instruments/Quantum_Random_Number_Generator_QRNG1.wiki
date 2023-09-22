@@ -107,11 +107,12 @@ based on the random numbers from the QRNG1.
  $ ./shortpassword.sh
  xMoH17hdWrkkRzLG
 
-===Randmoness testing===
+===Randomness testing===
 Test of the QRNG1 against dieharder and NIST STS. dieharder can found packaged
 in some modern linux distribution. Otherwise it can be downloaded from
 [https://webhome.phy.duke.edu/~rgb/General/dieharder.php here]. A github
-version which is more simpler to work with and better documentation can be found
+version of NIST's STS which is more simpler to work with and better 
+documentation can be found
 [https://github.com/terrillmoore/NIST-Statistical-Test-Suite here].
 In this example we are writing 200 gigabytes worth of randomness to a file and
 running both tests on the same file.
